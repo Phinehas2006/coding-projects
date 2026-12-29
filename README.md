@@ -2,7 +2,7 @@
 
 Welcome to my Coding Projects repository!
 
-I am Phinehas Powoh, a Computer Science student at the African Leadership College of Higher Education (ALCHE), passionate about software development, artificial intelligence, cybersecurity and building technology that solves real-world problems.
+I am Powoh Phinehas, a Computer Science student at the African Leadership College of Higher Education (ALCHE), passionate about software development, artificial intelligence, cybersecurity and building technology that solves real-world problems.
 
 This repository is a collection of projects, practical exercises and experiments that document my journey as a developer. It serves as a space where I apply the programming concepts I learn, explore new technologies and continuously improve my problem-solving skills.
 
