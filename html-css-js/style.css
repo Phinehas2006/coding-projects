@@ -1,0 +1,80 @@
+
+  
+.subscribe-button {
+    background-color: rgb(200, 0, 0);
+    color: yellow;  
+    border: none;
+    height: 36px;
+    width: 105px;
+    border-radius: 2px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: opacity 0.1s;
+  }
+.subscribe-button:hover {
+  opacity: 0.6;
+}
+.subscribe-button:active{
+  opacity: 0.4;
+}
+.Join-button {
+  background-color: white;
+  border-color: rgb(0, 3, 200);
+  border-style: solid;
+  border-radius: 1px;
+  border-radius: 2px;
+  cursor: pointer;
+  height: 36px;  
+  width: 62 px;
+ margin-left: 10px;
+ transition: background-color 1s,color 1s;
+}
+.Join-button:hover{
+  background-color: rgb(0, 3, 200);;
+  color:white;
+
+}
+.Join-button:active{
+  opacity: o.7;
+}
+.tweet-button {
+  margin-left: 10px;
+  background-color: rgb(2, 158, 255);
+  border: none;
+  height: 36px;
+  width: 70px;
+  border-radius: 17px;
+  font-weight: bolder;
+  cursor: pointer;
+  color: white;
+  transition: box-shadow 0.152s;
+  
+}
+.tweet-button:hover{
+box-shadow: 5px 5px 10px rgba(0, 0, 0,0.15);
+
+}
+
+.Linkedin {
+  background-color: rgb(10, 102, 194);
+  cursor: pointer;
+  border-radius: 25px;
+  font-weight: bolder;
+  height: 30px;
+  margin-left: 15px;
+  color: white;
+  padding-left: 5px;
+  padding-right: 5px;
+  
+}
+
+.Save {
+
+  background-color: white;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-left: 10px;
+  border-color: rgb(10, 102, 194);
+  border-style: double;
+
+}
