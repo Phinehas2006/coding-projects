@@ -34,8 +34,8 @@ Additional folders will be introduced as I explore other programming languages a
 
 | Language | Areas of Practice | Projects |
 | --- | --- | --- |
-| JavaScript | DOM manipulation, functions, logic and interactivity | [View projects](./javascript/) |
-| Python | Programming fundamentals, problem-solving and automation | [View projects](./python/) |
+| JavaScript | DOM manipulation, functions, logic and interactivity |
+| Python | Programming fundamentals, problem-solving and automation |
 
 ## 🚀 Getting Started
 
