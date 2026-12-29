@@ -32,7 +32,7 @@ Additional folders will be introduced as I explore other programming languages a
 
 ## 🛠️ Programming Languages
 
-| Language | Areas of Practice | Projects |
+| Language | Areas of Practice |
 | --- | --- | --- |
 | JavaScript | DOM manipulation, functions, logic and interactivity |
 | Python | Programming fundamentals, problem-solving and automation |
